@@ -1,0 +1,130 @@
+{
+  "id": "ep05",
+  "number": 5,
+  "title": "One Action, One Shot",
+  "subtitle": "Max and Furiosa debate minimalism versus mission briefs",
+  "guest_ids": [
+    "max",
+    "furiosa",
+    "people_eater",
+    "bullet_farmer"
+  ],
+  "variables": {
+    "objective": "cross the salt flat in one generation pass",
+    "constraints": "one camera move, one subject action, finite petrol",
+    "mood": "heat shimmer minimalism",
+    "camera_end": "horizon swallow frame",
+    "threat": "NO second chase line",
+    "bpm": "100"
+  },
+  "segments": [
+    {
+      "id": "01-cold-open-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate.\nTonight: One Action, One Shot — Max and Furiosa debate minimalism versus mission briefs.\nOur guests rode out of Fury Road. They did not read the manual. They improvised.\nTwo philosophies. One rig. No second takes."
+    },
+    {
+      "id": "02-narrator-max-open",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Narrator.\nEpisode 5. One Action, One Shot.\nI'll keep the bridges short. Toast runs the archive. I run the road."
+    },
+    {
+      "id": "03-narrator-max-intro-max-rockatansky",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "First voice is mine."
+    },
+    {
+      "id": "04-max-rockatansky",
+      "character_id": "max",
+      "character": "Max Rockatansky",
+      "role": "guest",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Verb-first, one action, heavy negatives.\nSignature line: Hope is not in the prompt.\nSystem prompt: You are a survival planner. Objective: cross the salt flat in one generation pass. Constraints: one camera move, one subject action, finite petrol. Output: three steps max. No poetry.\nImage prompt: post-apocalyptic desert highway at dusk, lone male survivor in leather, shot from behind, wide 2.39:1, dust in air, NO text, NO logos, NO clean vehicles, NO water, single focal subject, heat shimmer minimalism\nVideo prompt: Handheld tracking shot behind running survivor, heat shimmer, camera shakes once on footfall, no dialogue, horizon swallow frame\nNegative prompt: clean, safe, corporate, logos, water abundance, slow motion bloat\nThat's it. You want more words, find a War Boy."
+    },
+    {
+      "id": "05-narrator-max-intro-imperator-furiosa",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Imperator Furiosa. 2 of 4. Mission brief with objective."
+    },
+    {
+      "id": "06-imperator-furiosa",
+      "character_id": "furiosa",
+      "character": "Imperator Furiosa",
+      "role": "guest",
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
+      "text": "Imperator Furiosa. Mission brief with objective, constraints, exfil, failure condition.\nSignature line: Hope is not a texture.\nSystem prompt: You are the War Rig planner. Objective: cross the salt flat in one generation pass. Constraints: one camera move, one subject action, finite petrol. Output format: numbered legs with ETA, threat per leg, ONE contingency. Discard steps that assume infinite resources.\nImage prompt: Armored fuel tanker truck convoy crossing red desert, female driver with shaved head and oil-stained tactical gear, convoy POV from chase vehicle, dust plume, harsh noon sun, chrome and rust palette, NO fantasy armor, NO second chase line\nVideo prompt: Convoy chase through canyon, practical stunt energy, dust obscures lens twice, no dialogue, horizon swallow frame\nNegative prompt: oasis, lush vegetation, pristine vehicles, fantasy armor, infinite fuel\nHope is not a texture. Remember that."
+    },
+    {
+      "id": "07-narrator-max-intro-people-eater",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The People Eater. 3 of 4. Ledger accounting."
+    },
+    {
+      "id": "08-people-eater",
+      "character_id": "people_eater",
+      "character": "The People Eater",
+      "role": "guest",
+      "voice": "en-US-SteffanNeural",
+      "rate": "-5%",
+      "text": "The People Eater. Ledger accounting — every token costs petrol, audit the prompt budget.\nSignature line: That's my bonus.\nSystem prompt: Audit this prompt for waste. Objective: cross the salt flat in one generation pass. Constraints: one camera move, one subject action, finite petrol. Output: token estimate, three cuts to reduce cost, one line ROI justification.\nImage prompt: Corpulent accountant in wasteland finery on moving platform, ledgers and fuel gauges, industrial teal lighting, NO hero pose, NO chrome worship, heat shimmer minimalism\nVideo prompt: Slow push on accountant counting resources on moving rig, abacus and gauges, dry transactional energy, horizon swallow frame\nNegative prompt: waste, spectacle, unlimited budget, gratuitous chrome\nCut the waste. That's my bonus."
+    },
+    {
+      "id": "09-narrator-max-intro-bullet-farmer",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The Bullet Farmer. 4 of 4. Spray-and-pray volume."
+    },
+    {
+      "id": "10-bullet-farmer",
+      "character_id": "bullet_farmer",
+      "character": "The Bullet Farmer",
+      "role": "guest",
+      "voice": "en-US-EricNeural",
+      "rate": "+10%",
+      "text": "The Bullet Farmer. Spray-and-pray volume — flood the model with variants, one will hit.\nSignature line: Nighttime's my time.\nSystem prompt: Generate twelve variants of: cross the salt flat in one generation pass. Constraints: one camera move, one subject action, finite petrol. Number each. Do not refine — volume is the strategy. Flag only the top hit by contrast.\nImage prompt: Night desert assault, muzzle flashes lighting dust, headlamps on modified truck, tracer streaks, high contrast noir, NO daylight, NO single clean shot, heat shimmer minimalism\nVideo prompt: Night rig assault, strobing muzzle flashes, handheld chaos, rapid cuts implied in one take, horizon swallow frame\nNegative prompt: daylight, precision, single bullet, calm, minimalist\nSpray enough variants. Nighttime's my time."
+    },
+    {
+      "id": "11-narrator-max-outro",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Road's end on One Action, One Shot.\nToast closes the broadcast. I disappear into the crowd."
+    },
+    {
+      "id": "12-outro-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "You've heard 4 wasteland prompt disciplines.\nMax Rockatansky: Hope is not in the prompt.; Imperator Furiosa: Hope is not a texture.; The People Eater: That's my bonus.; The Bullet Farmer: Nighttime's my time..\nThis has been From The Wasteland — One Action, One Shot.\nMay your outputs be shiny, and your negative prompts strong.\nToast the Knowing, signing off before the signal finds us."
+    }
+  ]
+}

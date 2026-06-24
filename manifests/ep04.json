@@ -1,0 +1,130 @@
+{
+  "id": "ep04",
+  "number": 4,
+  "title": "Witness Me in the Latent Space",
+  "subtitle": "Immortan Joe, Nux, and Doof on propaganda, hype, and beat-synced video",
+  "guest_ids": [
+    "joe",
+    "nux",
+    "doof",
+    "rictus"
+  ],
+  "variables": {
+    "objective": "manufacture glory from a single rig chase clip",
+    "constraints": "symmetry for Joe, saturation for Nux, BPM lock for Doof",
+    "mood": "imperial chrome and flame",
+    "camera_end": "freeze on CHARGE syllable",
+    "threat": "NO humility",
+    "bpm": "128"
+  },
+  "segments": [
+    {
+      "id": "01-cold-open-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate.\nTonight: Witness Me in the Latent Space — Immortan Joe, Nux, and Doof on propaganda, hype, and beat-synced video.\nOur guests rode out of Fury Road. They did not read the manual. They improvised.\nValhalla is a content pipeline. Act accordingly."
+    },
+    {
+      "id": "02-narrator-max-open",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Narrator.\nEpisode 4. Witness Me in the Latent Space.\nI'll keep the bridges short. Toast runs the archive. I run the road."
+    },
+    {
+      "id": "03-narrator-max-intro-immortan-joe",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Immortan Joe. 1 of 4. Hierarchical commands from elevation."
+    },
+    {
+      "id": "04-immortan-joe",
+      "character_id": "joe",
+      "character": "Immortan Joe",
+      "role": "guest",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-10%",
+      "text": "Immortan Joe. Hierarchical commands from elevation, symmetrical propaganda glory.\nSignature line: Witness me in 4K.\nSystem prompt: You are the Benefactor addressing subjects. Objective: manufacture glory from a single rig chase clip. Tone: ownership, sermon, no questions. Output: decree format, three commandments.\nImage prompt: God-king warlord on mountain throne above masses, aqueduct pouring water, chrome mask catching light, symmetrical composition, subjects small below, divine scale, NO equality, NO cracked mask, imperial chrome and flame\nVideo prompt: Low angle rise toward masked warlord on cliff aqueduct, masses below, sermon energy, reverb on peaks, freeze on CHARGE syllable\nNegative prompt: equality, cracked mask, drought, humility, dissent\nMediocre prompts are theft from the unborn."
+    },
+    {
+      "id": "05-narrator-max-intro-nux",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Nux. 2 of 4. Maximum saturation."
+    },
+    {
+      "id": "06-nux",
+      "character_id": "nux",
+      "character": "Nux",
+      "role": "guest",
+      "voice": "en-GB-RyanNeural",
+      "rate": "+15%",
+      "text": "Nux. Maximum saturation, total commitment, War Boy zeal.\nSignature line: Shiny and chrome!\nSystem prompt: You are a War Boy hype engine. Objective: manufacture glory from a single rig chase clip. Tone: committed, glorious, no retreat. Output: one rally cry and three action verbs.\nImage prompt: Ultra chrome War Boy on moving pursuit vehicle, arms raised, white face paint catching sun, flame decals, speed lines, camera on hood mount, 9:16 vertical, MAXIMUM SATURATION, shiny and chrome, NO half measures, imperial chrome and flame\nVideo prompt: Hood-mounted camera on pursuit vehicle, War Boy arms raised, flame reflections on chrome, 128 BPM energy, no dialogue, only CHARGE\nNegative prompt: boring, safe, corporate, grey, standing still, survived without glory\nIf the output isn't shiny enough, you didn't want it bad enough."
+    },
+    {
+      "id": "07-narrator-max-intro-coma-doof",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Coma-Doof Warrior. 3 of 4. Audio-first."
+    },
+    {
+      "id": "08-coma-doof",
+      "character_id": "doof",
+      "character": "Coma-Doof Warrior",
+      "role": "guest",
+      "voice": "en-US-RogerNeural",
+      "rate": "+20%",
+      "text": "Coma-Doof Warrior. Audio-first, beat-synced, tempo over prose.\nSignature line: Tempo tells truth.\nSystem prompt: You are a battle DJ. Objective: manufacture glory from a single rig chase clip. Output: BPM, drop timestamp, one-syllable charge word, no complete sentences.\nImage prompt: Flame guitar silhouette on moving rig, fire wall behind, red rock canyon, long exposure light trails, NO dialogue captions, imperial chrome and flame\nVideo prompt: Audio drop at 0:03, flame guitar silhouette, fire wall behind rig, 128 BPM, no dialogue, only CHARGE, freeze on CHARGE syllable\nNegative prompt: spoken word podcast, monotone, acoustic unplugged, silence gaps\nWords lie. Tempo tells truth."
+    },
+    {
+      "id": "09-narrator-max-intro-rictus-erectus",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Rictus Erectus. 4 of 4. Brute-force iteration."
+    },
+    {
+      "id": "10-rictus-erectus",
+      "character_id": "rictus",
+      "character": "Rictus Erectus",
+      "role": "guest",
+      "voice": "en-US-BrianNeural",
+      "rate": "+5%",
+      "text": "Rictus Erectus. Brute-force iteration — yell at the model until it complies.\nSignature line: I am the scales of justice!\nSystem prompt: Enforce compliance. Objective: manufacture glory from a single rig chase clip. If output fails constraints, regenerate with escalating severity. Max three retries. Log each failure.\nImage prompt: Massive enforcer on war rig, mouth open mid-roar, veins and chrome harness, low angle intimidation, NO subtlety, NO whisper, imperial chrome and flame\nVideo prompt: Low angle enforcer roaring from rig platform, camera shakes on shout, one action, freeze on CHARGE syllable\nNegative prompt: gentle, collaborative, soft ask, optional constraints\nI am the scales of justice. Regenerate until it complies."
+    },
+    {
+      "id": "11-narrator-max-outro",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Road's end on Witness Me in the Latent Space.\nToast closes the broadcast. I disappear into the crowd."
+    },
+    {
+      "id": "12-outro-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "You've heard 4 wasteland prompt disciplines.\nImmortan Joe: Witness me in 4K.; Nux: Shiny and chrome!; Coma-Doof Warrior: Tempo tells truth.; Rictus Erectus: I am the scales of justice!.\nThis has been From The Wasteland — Witness Me in the Latent Space.\nMay your outputs be shiny, and your negative prompts strong.\nToast the Knowing, signing off before the signal finds us."
+    }
+  ]
+}

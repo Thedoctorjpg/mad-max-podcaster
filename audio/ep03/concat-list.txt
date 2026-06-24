@@ -1,0 +1,6 @@
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/00-cold-open-toast.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/01-capable.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/02-splendid-angharad.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/03-cheedo.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/04-the-dag.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep03/05-outro-toast.mp3'

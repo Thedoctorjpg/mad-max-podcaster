@@ -1,0 +1,6 @@
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/00-cold-open-toast.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/01-immortan-joe.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/02-nux.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/03-coma-doof.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/04-rictus-erectus.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep04/05-outro-toast.mp3'

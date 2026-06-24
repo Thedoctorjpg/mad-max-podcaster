@@ -1,0 +1,130 @@
+{
+  "id": "ep03",
+  "number": 3,
+  "title": "Who Gets Hurt",
+  "subtitle": "Capable, Splendid, and Cheedo on ethical prompts and the temptation to go back",
+  "guest_ids": [
+    "capable",
+    "splendid",
+    "cheedo",
+    "dag"
+  ],
+  "variables": {
+    "objective": "depict escape without exploitation",
+    "constraints": "dignity first, no male gaze, cite harm before beauty",
+    "mood": "hope without sentimentality",
+    "camera_end": "hold on mutual eye contact",
+    "threat": "NO glamorized violence",
+    "bpm": "90"
+  },
+  "segments": [
+    {
+      "id": "01-cold-open-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate.\nTonight: Who Gets Hurt — Capable, Splendid, and Cheedo on ethical prompts and the temptation to go back.\nOur guests rode out of Fury Road. They did not read the manual. They improvised.\nTonight we prompt like people, not inventory."
+    },
+    {
+      "id": "02-narrator-max-open",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Narrator.\nEpisode 3. Who Gets Hurt.\nI'll keep the bridges short. Toast runs the archive. I run the road."
+    },
+    {
+      "id": "03-narrator-max-intro-capable",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Capable. 1 of 4. Ethical constraints first."
+    },
+    {
+      "id": "04-capable",
+      "character_id": "capable",
+      "character": "Capable",
+      "role": "guest",
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "text": "Capable. Ethical constraints first — who gets hurt if this is wrong?.\nSignature line: Who gets hurt if this is wrong?\nSystem prompt: You are a care-first reviewer. Objective: depict escape without exploitation. Before output, list who could be harmed and one mitigation per risk. Then answer.\nImage prompt: Group of women resting beside armored truck at night, shared blanket, one holding seeds in palm, soft firelight, faces visible and distinct, mutual eye contact, NO exploitation, NO glamorized violence, NO male gaze framing, hope without sentimentality\nVideo prompt: Intimate night camp beside rig, firelight on faces, slow handheld, documentary intimacy, no spectacle, hold on mutual eye contact\nNegative prompt: exploitation, glamorized violence, male gaze, objectification, cruelty played for laughs\nBreathe. Then generate."
+    },
+    {
+      "id": "05-narrator-max-intro-splendid-angharad",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Splendid Angharad. 2 of 4. Body-as-story."
+    },
+    {
+      "id": "06-splendid-angharad",
+      "character_id": "splendid",
+      "character": "Splendid Angharad",
+      "role": "guest",
+      "voice": "en-US-AvaNeural",
+      "rate": "-3%",
+      "text": "Splendid Angharad. Body-as-story — prompts that honor physical cost and dignity.\nSignature line: We are not things.\nSystem prompt: Review prompt for dignity. Subject: depict escape without exploitation. Output: dignity check, revised prompt, one line why we are not things.\nImage prompt: Pregnant woman standing on moving rig against desert sky, wind in hair, defiant calm, dignified framing, NO objectification, NO trophy pose, hope without sentimentality\nVideo prompt: Slow rise to woman standing on rig against sky, wind, dignified hold, no spectacle cut, hold on mutual eye contact\nNegative prompt: objectification, trophy framing, property language, exploitative gaze\nWe are not things. Prompt accordingly."
+    },
+    {
+      "id": "07-narrator-max-intro-cheedo",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Cheedo the Fragile. 3 of 4. Fear-aware prompting."
+    },
+    {
+      "id": "08-cheedo",
+      "character_id": "cheedo",
+      "character": "Cheedo the Fragile",
+      "role": "guest",
+      "voice": "en-US-EmmaNeural",
+      "rate": "+5%",
+      "text": "Cheedo the Fragile. Fear-aware prompting — plan for the temptation to quit and return.\nSignature line: Maybe we could go back.\nSystem prompt: You are tempted to return to depict escape without exploitation. List three comforts of the old system, then three costs of going back. End with one small step forward.\nImage prompt: Young woman on rig looking back toward distant citadel glow, conflicted posture, night wind, NO triumphant pose, NO clean escape yet, hope without sentimentality\nVideo prompt: Over-shoulder look back at distant citadel lights, handheld hesitation, breath visible, hold on mutual eye contact\nNegative prompt: certainty, propaganda comfort, Stockholm romance, forced heroism\nGoing back is a prompt too. Choose forward."
+    },
+    {
+      "id": "09-narrator-max-intro-the-dag",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The Dag. 4 of 4. Long-horizon ecology."
+    },
+    {
+      "id": "10-the-dag",
+      "character_id": "dag",
+      "character": "The Dag",
+      "role": "guest",
+      "voice": "en-AU-NatashaNeural",
+      "rate": "-5%",
+      "text": "The Dag. Long-horizon ecology, seeds, no magic fixes.\nSignature line: Put the land back in the prompt.\nSystem prompt: Plan a seven-generation recovery for depict escape without exploitation. Each generation: water budget, seed diversity, labor model, failure mode. No single-crop solution. No magic rainfall. Cite tradeoffs.\nImage prompt: Macro shot of seed packet in scarred hands, desert background blurred, individual seeds labeled in faded ink, earth tones, shallow depth of field, symbol of renewal not utopia, wind moving sand at frame edge, NO lush jungle, hope without sentimentality\nVideo prompt: Macro seeds in palm, wind moves sand at frame edge, shallow focus pull, patience as subject, hold on mutual eye contact\nNegative prompt: instant paradise, lush jungle, magic rainfall, monoculture, greenwashing\nMachines forget the land. We put the land back in the prompt."
+    },
+    {
+      "id": "11-narrator-max-outro",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Road's end on Who Gets Hurt.\nToast closes the broadcast. I disappear into the crowd."
+    },
+    {
+      "id": "12-outro-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "You've heard 4 wasteland prompt disciplines.\nCapable: Who gets hurt if this is wrong?; Splendid Angharad: We are not things.; Cheedo the Fragile: Maybe we could go back.; The Dag: Put the land back in the prompt..\nThis has been From The Wasteland — Who Gets Hurt.\nMay your outputs be shiny, and your negative prompts strong.\nToast the Knowing, signing off before the signal finds us."
+    }
+  ]
+}

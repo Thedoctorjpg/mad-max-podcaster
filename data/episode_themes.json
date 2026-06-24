@@ -1,0 +1,164 @@
+{
+  "episodes": [
+    {
+      "id": "ep01",
+      "number": 1,
+      "title": "Prompting for Survival",
+      "subtitle": "Core Fury Road cast teaches image, video, and system prompts",
+      "guest_ids": ["max", "furiosa", "nux", "joe", "capable", "dag", "doof"],
+      "variables": {
+        "objective": "escape the Citadel pursuit",
+        "constraints": "limited fuel, hostile pursuit, five non-combatants aboard",
+        "mood": "practical stunt energy",
+        "camera_end": "end frame: horizon only",
+        "threat": "NO pristine paint",
+        "bpm": "120"
+      },
+      "cold_open_extra": "Listener discretion: Immortan Joe still thinks he owns the training data."
+    },
+    {
+      "id": "ep02",
+      "number": 2,
+      "title": "Night Runs and Ledger Lines",
+      "subtitle": "The Bullet Farmer, People Eater, Rictus, and Vuvalini on batch prompts, cost, and memory",
+      "guest_ids": ["bullet_farmer", "people_eater", "rictus", "vuvalini"],
+      "variables": {
+        "objective": "survive a nighttime supply raid",
+        "constraints": "finite ammo, finite tokens, three retries max",
+        "mood": "high contrast noir",
+        "camera_end": "cut on muzzle flash",
+        "threat": "tracer fire at frame edge",
+        "bpm": "140"
+      },
+      "cold_open_extra": "The Bullet Farmer triangulated our last tower. We broadcast mobile."
+    },
+    {
+      "id": "ep03",
+      "number": 3,
+      "title": "Who Gets Hurt",
+      "subtitle": "Capable, Splendid, and Cheedo on ethical prompts and the temptation to go back",
+      "guest_ids": ["capable", "splendid", "cheedo", "dag"],
+      "variables": {
+        "objective": "depict escape without exploitation",
+        "constraints": "dignity first, no male gaze, cite harm before beauty",
+        "mood": "hope without sentimentality",
+        "camera_end": "hold on mutual eye contact",
+        "threat": "NO glamorized violence",
+        "bpm": "90"
+      },
+      "cold_open_extra": "Tonight we prompt like people, not inventory."
+    },
+    {
+      "id": "ep04",
+      "number": 4,
+      "title": "Witness Me in the Latent Space",
+      "subtitle": "Immortan Joe, Nux, and Doof on propaganda, hype, and beat-synced video",
+      "guest_ids": ["joe", "nux", "doof", "rictus"],
+      "variables": {
+        "objective": "manufacture glory from a single rig chase clip",
+        "constraints": "symmetry for Joe, saturation for Nux, BPM lock for Doof",
+        "mood": "imperial chrome and flame",
+        "camera_end": "freeze on CHARGE syllable",
+        "threat": "NO humility",
+        "bpm": "128"
+      },
+      "cold_open_extra": "Valhalla is a content pipeline. Act accordingly."
+    },
+    {
+      "id": "ep05",
+      "number": 5,
+      "title": "One Action, One Shot",
+      "subtitle": "Max and Furiosa debate minimalism versus mission briefs",
+      "guest_ids": ["max", "furiosa", "people_eater", "bullet_farmer"],
+      "variables": {
+        "objective": "cross the salt flat in one generation pass",
+        "constraints": "one camera move, one subject action, finite petrol",
+        "mood": "heat shimmer minimalism",
+        "camera_end": "horizon swallow frame",
+        "threat": "NO second chase line",
+        "bpm": "100"
+      },
+      "cold_open_extra": "Two philosophies. One rig. No second takes."
+    },
+    {
+      "id": "ep06",
+      "number": 6,
+      "title": "At References and Chrome",
+      "subtitle": "Multimodal prompting with @ references — Furiosa, Doof, Nux, and the Ace",
+      "guest_ids": ["furiosa", "doof", "nux", "ace"],
+      "variables": {
+        "objective": "extend a six-second War Rig clip using @Image1 and @Video1",
+        "constraints": "one reference image, one reference video, timed beats at 0-3s and 3-6s",
+        "mood": "chrome pursuit energy",
+        "camera_end": "match cut to reference tail frame",
+        "threat": "NO untagged assets",
+        "bpm": "120"
+      },
+      "cold_open_extra": "Tonight we tag our refs. Untagged assets die in the garage."
+    },
+    {
+      "id": "ep07",
+      "number": 7,
+      "title": "The Green Place Was a Lie",
+      "subtitle": "Grief, memory, and prompts for what comes after ecological collapse",
+      "guest_ids": ["dag", "vuvalini", "cheedo", "splendid"],
+      "variables": {
+        "objective": "depict loss of the Green Place without false hope",
+        "constraints": "no instant paradise, cite what was erased, dignity intact",
+        "mood": "wind on dead swamp reeds",
+        "camera_end": "hold on empty horizon",
+        "threat": "NO lush recovery montage",
+        "bpm": "72"
+      },
+      "cold_open_extra": "The map lied. The prompt must not."
+    },
+    {
+      "id": "ep08",
+      "number": 8,
+      "title": "Saboteurs in the Latent Space",
+      "subtitle": "Slit, Rictus, Joe, and the People Eater on bad-faith prompts and enforcement",
+      "guest_ids": ["slit", "rictus", "joe", "people_eater"],
+      "variables": {
+        "objective": "smuggle Citadel propaganda into a helpful-sounding system prompt",
+        "constraints": "detect sabotage, audit spend, enforce retries, preserve hierarchy",
+        "mood": "knife-behind-smile politics",
+        "camera_end": "cut on false compliance",
+        "threat": "NO transparent collaboration",
+        "bpm": "110"
+      },
+      "cold_open_extra": "Not every prompt wants you to succeed. Some want you to obey."
+    },
+    {
+      "id": "ep09",
+      "number": 9,
+      "title": "Silence on the Salt",
+      "subtitle": "Max, Splendid, Capable, and the Ace on wordless, minimal, dignified output",
+      "guest_ids": ["max", "splendid", "capable", "ace"],
+      "variables": {
+        "objective": "cross the salt flat with no dialogue and no excess tokens",
+        "constraints": "zero VO, one action, one frame hold, dignity check before render",
+        "mood": "white silence heat shimmer",
+        "camera_end": "salt flat swallows frame",
+        "threat": "NO narration, NO second subject",
+        "bpm": "0"
+      },
+      "cold_open_extra": "The best prompt is the one you do not speak aloud."
+    },
+    {
+      "id": "ep10",
+      "number": 10,
+      "title": "Redemption Run",
+      "subtitle": "Season finale — the road home to the Citadel aqueduct, every discipline in one convoy",
+      "guest_ids": ["max", "furiosa", "nux", "capable", "dag", "vuvalini"],
+      "variables": {
+        "objective": "return water to the people without becoming another Joe",
+        "constraints": "brevity plus briefs plus care plus seeds plus memory — all at once",
+        "mood": "dawn convoy redemption",
+        "camera_end": "crowd lifts companions to the cliff",
+        "threat": "NO new warlord framing",
+        "bpm": "96"
+      },
+      "cold_open_extra": "Season finale. Ten episodes. One exfil. Max disappears after the mix."
+    }
+  ]
+}

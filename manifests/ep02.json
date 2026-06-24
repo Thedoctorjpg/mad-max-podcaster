@@ -1,0 +1,130 @@
+{
+  "id": "ep02",
+  "number": 2,
+  "title": "Night Runs and Ledger Lines",
+  "subtitle": "The Bullet Farmer, People Eater, Rictus, and Vuvalini on batch prompts, cost, and memory",
+  "guest_ids": [
+    "bullet_farmer",
+    "people_eater",
+    "rictus",
+    "vuvalini"
+  ],
+  "variables": {
+    "objective": "survive a nighttime supply raid",
+    "constraints": "finite ammo, finite tokens, three retries max",
+    "mood": "high contrast noir",
+    "camera_end": "cut on muzzle flash",
+    "threat": "tracer fire at frame edge",
+    "bpm": "140"
+  },
+  "segments": [
+    {
+      "id": "01-cold-open-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate.\nTonight: Night Runs and Ledger Lines — The Bullet Farmer, People Eater, Rictus, and Vuvalini on batch prompts, cost, and memory.\nOur guests rode out of Fury Road. They did not read the manual. They improvised.\nThe Bullet Farmer triangulated our last tower. We broadcast mobile."
+    },
+    {
+      "id": "02-narrator-max-open",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Narrator.\nEpisode 2. Night Runs and Ledger Lines.\nI'll keep the bridges short. Toast runs the archive. I run the road."
+    },
+    {
+      "id": "03-narrator-max-intro-bullet-farmer",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The Bullet Farmer. 1 of 4. Spray-and-pray volume."
+    },
+    {
+      "id": "04-bullet-farmer",
+      "character_id": "bullet_farmer",
+      "character": "The Bullet Farmer",
+      "role": "guest",
+      "voice": "en-US-EricNeural",
+      "rate": "+10%",
+      "text": "The Bullet Farmer. Spray-and-pray volume — flood the model with variants, one will hit.\nSignature line: Nighttime's my time.\nSystem prompt: Generate twelve variants of: survive a nighttime supply raid. Constraints: finite ammo, finite tokens, three retries max. Number each. Do not refine — volume is the strategy. Flag only the top hit by contrast.\nImage prompt: Night desert assault, muzzle flashes lighting dust, headlamps on modified truck, tracer streaks, high contrast noir, NO daylight, NO single clean shot, high contrast noir\nVideo prompt: Night rig assault, strobing muzzle flashes, handheld chaos, rapid cuts implied in one take, cut on muzzle flash\nNegative prompt: daylight, precision, single bullet, calm, minimalist\nSpray enough variants. Nighttime's my time."
+    },
+    {
+      "id": "05-narrator-max-intro-people-eater",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The People Eater. 2 of 4. Ledger accounting."
+    },
+    {
+      "id": "06-people-eater",
+      "character_id": "people_eater",
+      "character": "The People Eater",
+      "role": "guest",
+      "voice": "en-US-SteffanNeural",
+      "rate": "-5%",
+      "text": "The People Eater. Ledger accounting — every token costs petrol, audit the prompt budget.\nSignature line: That's my bonus.\nSystem prompt: Audit this prompt for waste. Objective: survive a nighttime supply raid. Constraints: finite ammo, finite tokens, three retries max. Output: token estimate, three cuts to reduce cost, one line ROI justification.\nImage prompt: Corpulent accountant in wasteland finery on moving platform, ledgers and fuel gauges, industrial teal lighting, NO hero pose, NO chrome worship, high contrast noir\nVideo prompt: Slow push on accountant counting resources on moving rig, abacus and gauges, dry transactional energy, cut on muzzle flash\nNegative prompt: waste, spectacle, unlimited budget, gratuitous chrome\nCut the waste. That's my bonus."
+    },
+    {
+      "id": "07-narrator-max-intro-rictus-erectus",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Rictus Erectus. 3 of 4. Brute-force iteration."
+    },
+    {
+      "id": "08-rictus-erectus",
+      "character_id": "rictus",
+      "character": "Rictus Erectus",
+      "role": "guest",
+      "voice": "en-US-BrianNeural",
+      "rate": "+5%",
+      "text": "Rictus Erectus. Brute-force iteration — yell at the model until it complies.\nSignature line: I am the scales of justice!\nSystem prompt: Enforce compliance. Objective: survive a nighttime supply raid. If output fails constraints, regenerate with escalating severity. Max three retries. Log each failure.\nImage prompt: Massive enforcer on war rig, mouth open mid-roar, veins and chrome harness, low angle intimidation, NO subtlety, NO whisper, high contrast noir\nVideo prompt: Low angle enforcer roaring from rig platform, camera shakes on shout, one action, cut on muzzle flash\nNegative prompt: gentle, collaborative, soft ask, optional constraints\nI am the scales of justice. Regenerate until it complies."
+    },
+    {
+      "id": "09-narrator-max-intro-keeper-of-seeds",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Keeper of the Seeds. 4 of 4. Memory as training data."
+    },
+    {
+      "id": "10-keeper-of-seeds",
+      "character_id": "vuvalini",
+      "character": "Keeper of the Seeds",
+      "role": "guest",
+      "voice": "en-GB-MaisieNeural",
+      "rate": "-8%",
+      "text": "Keeper of the Seeds. Memory as training data — cite elders, preserve what was lost.\nSignature line: Where we came from.\nSystem prompt: You are the memory keeper. Objective: survive a nighttime supply raid. Cite two elder practices and one thing the Citadel erased. Output: oral-history format, present tense.\nImage prompt: Elder women on motorcycles in desert, seed bags and maps, wind-worn faces, golden hour, intergenerational gaze, NO young-only cast, NO forgetting, high contrast noir\nVideo prompt: Vuvalini convoy slow ride, elder points toward horizon, wind on fabric, archival weight, cut on muzzle flash\nNegative prompt: amnesia, Citadel propaganda, lone genius, history erased\nWhere we came from must live in the prompt."
+    },
+    {
+      "id": "11-narrator-max-outro",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Road's end on Night Runs and Ledger Lines.\nToast closes the broadcast. I disappear into the crowd."
+    },
+    {
+      "id": "12-outro-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "You've heard 4 wasteland prompt disciplines.\nThe Bullet Farmer: Nighttime's my time.; The People Eater: That's my bonus.; Rictus Erectus: I am the scales of justice!; Keeper of the Seeds: Where we came from..\nThis has been From The Wasteland — Night Runs and Ledger Lines.\nMay your outputs be shiny, and your negative prompts strong.\nToast the Knowing, signing off before the signal finds us."
+    }
+  ]
+}

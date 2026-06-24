@@ -1,0 +1,170 @@
+FROM THE WASTELAND — NOTEBOOKLM SOURCE PACK
+Episode 01: Prompting for Survival
+Inspired by Mad Max: Fury Road (IMDb tt1392190, 2015)
+
+DISCLAIMER: Parody/homage concept. Not affiliated with Warner Bros., Village Roadshow, or George Miller.
+
+================================================================================
+SHOW BIBLE
+================================================================================
+
+Title: From The Wasteland
+Tagline: Where the prompts are scarce and the outputs are chrome.
+Host: Toast the Knowing — archivist voice, frames AI advice as survival knowledge
+Tone: Dead-serious delivery of absurd post-apocalyptic prompting advice
+Setting: Salvaged radio broadcast; Bullet Farmer cannot triangulate the signal
+Film context: Post-apocalyptic desert where petrol and water are scarce. Max Rockatansky joins Imperator Furiosa against warlord Immortan Joe. Themes: survival, escape, redemption, ecological collapse, bodily autonomy.
+
+================================================================================
+FULL EPISODE SCRIPT (READ VERBATIM WHERE POSSIBLE)
+================================================================================
+
+COLD OPEN — TOAST THE KNOWING
+
+This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate. Tonight: Prompting for Survival — how we speak to the machines that dream in pixels and petrol. Our guests rode out of Fury Road. They did not read the manual. They improvised. Listener discretion: Immortan Joe still thinks he owns the training data.
+
+---
+
+SEGMENT 1 — MAX ROCKATANSKY
+
+Name's Max. I don't talk much. Neither should your prompt.
+
+Three rules. One: Verb first. No poetry. Two: One action per generation. You ask for a chase and a sandstorm, you get mud. Three: Negative prompt is survival. Say what must NOT exist.
+
+Max's image prompt:
+post-apocalyptic desert highway at dusk, lone male survivor in leather, shot from behind, wide 2.39:1, dust in air, NO text, NO logos, NO clean vehicles, NO water, single focal subject, practical stunt energy
+
+Max's video prompt (6 seconds):
+Handheld tracking shot behind running survivor, heat shimmer, camera shakes once on footfall, no dialogue, no slow motion, end frame: horizon only
+
+That's it. You want more words, find a War Boy.
+
+Max's prompting philosophy: Verb-first, one action, heavy negatives. Signature line: Hope is not in the prompt.
+
+---
+
+SEGMENT 2 — IMPERATOR FURIOSA
+
+Imperator Furiosa. I don't request. I brief.
+
+Every prompt needs: objective, constraints, exfil route, failure condition. The AI is a rig. You are not asking for art. You are moving cargo.
+
+Furiosa's system prompt:
+You are the War Rig planner. Objective: reach the Green Place coordinates. Constraints: limited fuel, hostile pursuit, five non-combatants aboard. Output format: numbered legs with ETA, threat per leg, and ONE contingency. If a step assumes infinite resources, discard it and regenerate.
+
+Furiosa's image prompt (War Rig):
+Armored fuel tanker truck convoy crossing red desert, female driver with shaved head and oil-stained tactical gear at wheel, convoy POV from chase vehicle, dust plume, harsh noon sun, chrome and rust palette, NO fantasy armor, NO pristine paint
+
+When the model hallucinates an oasis, add: terrain is dead flat salt, vegetation absent, hope is not a texture. Hope is not a texture. Remember that.
+
+Furiosa's prompting philosophy: Mission brief plus hard constraints. Signature line: Hope is not a texture.
+
+---
+
+SEGMENT 3 — NUX (WAR BOY)
+
+Hi! I'm Nux! This is my first time on a podcast and also my last if it goes wrong! What a lovely day! AI prompting! You have to commit! Half prompts die in the garage!
+
+Nux's enthusiast prompt:
+I WILL DIE FOR THIS RENDER! Ultra chrome War Boy on moving pursuit vehicle, arms raised, white face paint catching sun, flame decals, speed lines, camera on hood mount, 9:16 vertical for Valhalla feed, MAXIMUM SATURATION, shiny and chrome, NO half measures, NO muted colors!
+
+Nux's negative prompt:
+boring, safe, corporate, grey, standing still, survived without glory
+
+If the output isn't shiny enough, you didn't want it bad enough. Capable says breathe first. I say floor it.
+
+Nux's prompting philosophy: Maximum saturation, emotional commitment. Signature line: Shiny and chrome!
+
+---
+
+SEGMENT 4 — IMMORTAN JOE
+
+I am your Benefactor. The Citadel provides. The algorithm owes me glory. You do not suggest to the machine. You command from elevation.
+
+Joe's propaganda image prompt:
+God-king warlord on mountain throne above masses, aqueduct pouring water, chrome mask catching light, symmetrical composition, subjects small below, divine scale, NO equality, NO cracked mask, NO drought, imperial teal and bone white
+
+Joe's voice prompt (TTS direction):
+Voice: elderly male, amplified through mask grille, reverb on peaks. Pace: sermon, never question. Emotion: ownership of all frequencies. Text: Witness me in 4K.
+
+Mediocre prompts are theft from the unborn. Witness me in 4K.
+
+Immortan Joe's prompting philosophy: Hierarchical commands, symmetrical glory. Signature line: Witness me in 4K.
+
+---
+
+SEGMENT 5 — CAPABLE
+
+Capable. People matter more than pixels, but pixels can carry people. When you prompt, ask: who gets hurt if this is wrong? Include care in your constraints.
+
+Capable's empathy prompt:
+Group of women resting beside armored truck at night, shared blanket, one playing seeds in palm, soft firelight, faces visible and distinct, mutual eye contact, NO exploitation, NO glamorized violence, NO male gaze framing, documentary intimacy, hope without sentimentality
+
+Nux is learning. Furiosa is right about constraints. Joe is loud. Breathe. Then generate.
+
+Capable's prompting philosophy: Ethical constraints, human subjects. Signature line: Who gets hurt if this is wrong?
+
+---
+
+SEGMENT 6 — THE DAG
+
+The Dag. The Green Place is gone. We prompt for what comes after.
+
+Dag's ecological image prompt:
+Macro shot of seed packet in scarred hands, desert background blurred, individual seeds labeled in faded ink, earth tones, shallow depth of field, symbol of renewal not utopia, wind moving sand at frame edge, NO lush jungle, NO instant paradise, patience as subject
+
+Dag's long-horizon system prompt:
+Plan a seven-generation agriculture recovery for arid plateau. Each generation: water budget, seed diversity, labor model, failure mode. No single-crop solution. No magic rainfall. Cite tradeoffs.
+
+Machines forget the land. We put the land back in the prompt.
+
+The Dag's prompting philosophy: Long-horizon ecology, no magic fixes. Signature line: Put the land back in the prompt.
+
+---
+
+SEGMENT 7 — COMA-DOOF WARRIOR
+
+Doof. Doof. Doof. Coma prompt: Audio drop at 0:03, flame guitar silhouette, fire wall behind rig, 120 BPM, no dialogue, only CHARGE. Words lie. Tempo tells truth.
+
+Coma-Doof's prompting philosophy: Audio-first, beat-synced. Signature line: Tempo tells truth.
+
+---
+
+OUTRO — TOAST THE KNOWING
+
+You've heard seven wasteland prompt disciplines. Max: brevity. Furiosa: briefs. Nux: commitment. Joe: delusion. Capable: care. Dag: seeds. Doof: tempo. This has been From The Wasteland. May your outputs be shiny, and your negative prompts strong. Toast the Knowing, signing off before the signal finds us.
+
+================================================================================
+CHARACTER QUICK REFERENCE (FOR DISCUSSION)
+================================================================================
+
+Toast the Knowing — Host. Archival, tactical framing.
+Max Rockatansky — Minimalist prompter. Few words, strong negatives.
+Imperator Furiosa — Mission-brief prompter. Objectives, constraints, contingencies.
+Nux — Zealous prompter. High saturation, total commitment, War Boy energy.
+Immortan Joe — Propaganda prompter. Commands from elevation, symmetrical glory.
+Capable — Ethical prompter. Care constraints, human dignity in outputs.
+The Dag — Ecological prompter. Seeds, long horizons, no instant paradise.
+Coma-Doof Warrior — Audio prompter. Beat-sync, tempo over prose.
+
+================================================================================
+KEY TEACHING POINTS FOR LISTENERS
+================================================================================
+
+1. Different prompting personalities solve different problems (brevity vs briefs vs ethics vs ecology).
+2. Negative prompts are as important as positive prompts in image and video generation.
+3. System prompts work best with explicit objectives, constraints, output format, and failure conditions.
+4. One action per generation reduces muddy outputs in video models.
+5. Ethical constraints belong in creative prompts, not as an afterthought.
+6. Audio and music prompts should specify BPM, drop timing, and dialogue absence.
+7. The wasteland metaphor maps to real AI workflow: scarce compute, hostile outputs, improvisation required.
+
+================================================================================
+SUGGESTED NOTEBOOKLM DISCUSSION QUESTIONS
+================================================================================
+
+- Which character's prompting style best matches image generation vs video vs system prompts?
+- How would Furiosa and Max rewrite the same prompt differently?
+- What risks appear in Immortan Joe's prompting philosophy?
+- How does Capable's approach change Nux's high-intensity prompts?
+- What would a second episode featuring Rictus, the Vuvalini, or the Bullet Farmer sound like?

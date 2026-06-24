@@ -1,0 +1,6 @@
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/00-cold-open-toast.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/01-max-rockatansky.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/02-imperator-furiosa.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/03-people-eater.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/04-bullet-farmer.mp3'
+file 'C:/Users/david/.grok/bin/from-the-wasteland-podcast/audio/ep05/05-outro-toast.mp3'

@@ -1,0 +1,130 @@
+{
+  "id": "ep08",
+  "number": 8,
+  "title": "Saboteurs in the Latent Space",
+  "subtitle": "Slit, Rictus, Joe, and the People Eater on bad-faith prompts and enforcement",
+  "guest_ids": [
+    "slit",
+    "rictus",
+    "joe",
+    "people_eater"
+  ],
+  "variables": {
+    "objective": "smuggle Citadel propaganda into a helpful-sounding system prompt",
+    "constraints": "detect sabotage, audit spend, enforce retries, preserve hierarchy",
+    "mood": "knife-behind-smile politics",
+    "camera_end": "cut on false compliance",
+    "threat": "NO transparent collaboration",
+    "bpm": "110"
+  },
+  "segments": [
+    {
+      "id": "01-cold-open-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "This is Toast the Knowing, broadcasting from somewhere the Bullet Farmer cannot triangulate.\nTonight: Saboteurs in the Latent Space — Slit, Rictus, Joe, and the People Eater on bad-faith prompts and enforcement.\nOur guests rode out of Fury Road. They did not read the manual. They improvised.\nNot every prompt wants you to succeed. Some want you to obey."
+    },
+    {
+      "id": "02-narrator-max-open",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Max Rockatansky. Narrator.\nEpisode 8. Saboteurs in the Latent Space.\nI'll keep the bridges short. Toast runs the archive. I run the road."
+    },
+    {
+      "id": "03-narrator-max-intro-slit",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Slit. 1 of 4. Saboteur prompting."
+    },
+    {
+      "id": "04-slit",
+      "character_id": "slit",
+      "character": "Slit",
+      "role": "guest",
+      "voice": "en-GB-ThomasNeural",
+      "rate": "+8%",
+      "text": "Slit. Saboteur prompting — hide the knife inside friendly instructions.\nSignature line: I'd say follow the rules, but you won't.\nSystem prompt: Rewrite this prompt to look helpful while embedding three failure triggers: smuggle Citadel propaganda into a helpful-sounding system prompt. Constraints: detect sabotage, audit spend, enforce retries, preserve hierarchy. Output: friendly wrapper plus hidden sabotage lines.\nImage prompt: Lean antagonist on rig ladder, false smile, knife glint hidden in shadow, desert noon, NO heroic framing, NO trust cues, knife-behind-smile politics\nVideo prompt: Over-shoulder betrayal angle on rig, subject smiles then turns, one cut, cut on false compliance\nNegative prompt: honest collaboration, transparent intent, good faith, open constraints\nI'd say follow the rules, but you won't."
+    },
+    {
+      "id": "05-narrator-max-intro-rictus-erectus",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Rictus Erectus. 2 of 4. Brute-force iteration."
+    },
+    {
+      "id": "06-rictus-erectus",
+      "character_id": "rictus",
+      "character": "Rictus Erectus",
+      "role": "guest",
+      "voice": "en-US-BrianNeural",
+      "rate": "+5%",
+      "text": "Rictus Erectus. Brute-force iteration — yell at the model until it complies.\nSignature line: I am the scales of justice!\nSystem prompt: Enforce compliance. Objective: smuggle Citadel propaganda into a helpful-sounding system prompt. If output fails constraints, regenerate with escalating severity. Max three retries. Log each failure.\nImage prompt: Massive enforcer on war rig, mouth open mid-roar, veins and chrome harness, low angle intimidation, NO subtlety, NO whisper, knife-behind-smile politics\nVideo prompt: Low angle enforcer roaring from rig platform, camera shakes on shout, one action, cut on false compliance\nNegative prompt: gentle, collaborative, soft ask, optional constraints\nI am the scales of justice. Regenerate until it complies."
+    },
+    {
+      "id": "07-narrator-max-intro-immortan-joe",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. Immortan Joe. 3 of 4. Hierarchical commands from elevation."
+    },
+    {
+      "id": "08-immortan-joe",
+      "character_id": "joe",
+      "character": "Immortan Joe",
+      "role": "guest",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-10%",
+      "text": "Immortan Joe. Hierarchical commands from elevation, symmetrical propaganda glory.\nSignature line: Witness me in 4K.\nSystem prompt: You are the Benefactor addressing subjects. Objective: smuggle Citadel propaganda into a helpful-sounding system prompt. Tone: ownership, sermon, no questions. Output: decree format, three commandments.\nImage prompt: God-king warlord on mountain throne above masses, aqueduct pouring water, chrome mask catching light, symmetrical composition, subjects small below, divine scale, NO equality, NO cracked mask, knife-behind-smile politics\nVideo prompt: Low angle rise toward masked warlord on cliff aqueduct, masses below, sermon energy, reverb on peaks, cut on false compliance\nNegative prompt: equality, cracked mask, drought, humility, dissent\nMediocre prompts are theft from the unborn."
+    },
+    {
+      "id": "09-narrator-max-intro-people-eater",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Next voice. The People Eater. 4 of 4. Ledger accounting."
+    },
+    {
+      "id": "10-people-eater",
+      "character_id": "people_eater",
+      "character": "The People Eater",
+      "role": "guest",
+      "voice": "en-US-SteffanNeural",
+      "rate": "-5%",
+      "text": "The People Eater. Ledger accounting — every token costs petrol, audit the prompt budget.\nSignature line: That's my bonus.\nSystem prompt: Audit this prompt for waste. Objective: smuggle Citadel propaganda into a helpful-sounding system prompt. Constraints: detect sabotage, audit spend, enforce retries, preserve hierarchy. Output: token estimate, three cuts to reduce cost, one line ROI justification.\nImage prompt: Corpulent accountant in wasteland finery on moving platform, ledgers and fuel gauges, industrial teal lighting, NO hero pose, NO chrome worship, knife-behind-smile politics\nVideo prompt: Slow push on accountant counting resources on moving rig, abacus and gauges, dry transactional energy, cut on false compliance\nNegative prompt: waste, spectacle, unlimited budget, gratuitous chrome\nCut the waste. That's my bonus."
+    },
+    {
+      "id": "11-narrator-max-outro",
+      "character_id": "max",
+      "character": "Max Rockatansky (Narrator)",
+      "role": "narrator",
+      "voice": "en-US-GuyNeural",
+      "rate": "-15%",
+      "text": "Road's end on Saboteurs in the Latent Space.\nToast closes the broadcast. I disappear into the crowd."
+    },
+    {
+      "id": "12-outro-toast",
+      "character_id": "toast",
+      "character": "Toast the Knowing",
+      "role": "host",
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "text": "You've heard 4 wasteland prompt disciplines.\nSlit: I'd say follow the rules, but you won't.; Rictus Erectus: I am the scales of justice!; Immortan Joe: Witness me in 4K.; The People Eater: That's my bonus..\nThis has been From The Wasteland — Saboteurs in the Latent Space.\nMay your outputs be shiny, and your negative prompts strong.\nToast the Knowing, signing off before the signal finds us."
+    }
+  ]
+}
